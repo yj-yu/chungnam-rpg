@@ -1,0 +1,161 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일(world, player, rpg, ui, roles, main, i18n)은 모든 지거국 *-rpg 저장소가 같고,
+   학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   start: 정문 안쪽 시작 자리(site.json origin 기준 미터, x 동쪽 z 남쪽), yaw: 바라보는 쪽.
+   quests: {id, t:[한국어, English], rx(건물 이름 정규식) 또는 kind, goal, xp} */
+window.SCHOOL = {
+ "id": "chungnam",
+ "short": [
+  "충남대",
+  "CNU"
+ ],
+ "full": [
+  "충남대학교",
+  "Chungnam National University"
+ ],
+ "campus": [
+  "대덕캠퍼스",
+  "Daedeok campus"
+ ],
+ "start": [
+  -175,
+  387
+ ],
+ "yaw": -3.133,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "궁동 산책러",
+   "Gung-dong Stroller"
+  ],
+  [
+   5,
+   "캠퍼스 지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "반도지 벤치 단골",
+   "Bandoji Bench Regular"
+  ],
+  [
+   12,
+   "중도 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "백마 기수",
+   "White Horse Rider"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "어은동산 탐험가",
+   "Eeun Hill Explorer"
+  ],
+  [
+   30,
+   "충남대 전설",
+   "CNU Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "lib",
+   "t": [
+    "중앙도서관 찾아가기",
+    "Visit the Central Library"
+   ],
+   "rx": "충남대학교 중앙도서관",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공과대학 호관 네 곳",
+    "Four engineering halls"
+   ],
+   "rx": "^공과대학 ?[0-9]호관$",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "sci",
+   "t": [
+    "자연과학대학 호관 세 곳",
+    "Three natural science halls"
+   ],
+   "rx": "^자연과학대학 [0-9]호관$",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "union",
+   "t": [
+    "학생회관 세 곳 다 들러 보기",
+    "Visit all three student unions"
+   ],
+   "rx": "학생회관",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "학생생활관 다섯 동",
+    "Five dorm buildings"
+   ],
+   "kind": "dorm",
+   "goal": 5,
+   "xp": 100
+  }
+ ],
+ "testBuilding": "충남대학교 본부"
+};
+document.documentElement.style.setProperty("--c1", "#003876");
+document.documentElement.style.setProperty("--c2", "#0b6bb8");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#003876",
+  "accent": "#8fc3ff"
+ },
+ "mascot": {
+  "kind": "horse",
+  "body": "#f7f7f2",
+  "dark": "#3f78d8",
+  "name": [
+   "차차",
+   "Chacha"
+  ],
+  "about": [
+   "충남대 마스코트 차차는 푸른 갈기의 백마예요. 70년 세계여행을 마치고 개교 70주년에 학교로 돌아왔대요.",
+   "Chacha, CNU's mascot, is a white horse with a blue mane who came home for the 70th anniversary after a 70-year trip around the world."
+  ],
+  "lines": [
+   [
+    "세계여행 이야기 들을래요? 70년치라 좀 길어요.",
+    "Want to hear about my world trip? It's 70 years long."
+   ]
+  ],
+  "source": "https://www.segye.com/newsView/20231101523349",
+  "emoji": "🐎"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [-175, 387], "name": ["충남대학교 정문", "CNU Main Gate"], "plate": ["충남대학교", "CHUNGNAM NATIONAL UNIVERSITY"], "about": ["충남대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "CNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "motto", "kind": "clocktower", "at": [-266, -58.9], "name": ["교시탑", "Motto Tower"], "about": ["교시 창의, 개발, 봉사를 상징하는 세 면의 탑. 높이가 20.2미터예요.", "A three-sided tower for the motto of creativity, development and service. It stands 20.2 meters tall."], "sides": 3, "h": 20.2, "r": 2.2, "cap": "flat"},
+ {"id": "pagoda", "kind": "pagoda", "at": [-209.2, 83.7], "name": ["충대석탑", "CNU Stone Pagoda"], "about": ["백제 정림사지 5층 석탑을 본떠 도서관 앞에 세운 탑이에요.", "A replica of the Baekje-era Jeongnimsa five-story pagoda, set in front of the library."], "floors": 5, "size": 1.1, "model": "models/landmarks/pagoda.json", "mh": 8.3}
+];

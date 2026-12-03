@@ -90,5 +90,148 @@
    "t": "기숙사에서 강의동까지 걷다 보면 캠퍼스가 넓다는 게 실감나요.",
    "en": "Walking from the dorm to class, you really feel how big the campus is."
   }
+ ],
+ "seasons": [
+  {
+   "id": "term",
+   "months": [
+    3,
+    9
+   ],
+   "icon": "🎒",
+   "t": "개강 주간",
+   "en": "First week of term",
+   "hint": "교양동 엘리베이터 대신 계단으로 올라가기",
+   "hintEn": "Take the stairs instead of the elevator at the liberal arts building",
+   "rx": "백마교양교육관",
+   "xp": 40,
+   "say": "개강 첫 주엔 교양동 강의실 번호 찾다가 한 층씩 다 돌아요.",
+   "sayEn": "In week one I check every floor of the liberal arts building looking for my room."
+  },
+  {
+   "id": "bloom",
+   "months": [
+    4
+   ],
+   "icon": "🌺",
+   "t": "철쭉 피는 캠퍼스",
+   "en": "Azaleas in bloom",
+   "hint": "백마상 둘레 철쭉 보고 소원 하나 빌기",
+   "hintEn": "See the azaleas around the White Horse Statue and make a wish",
+   "rx": "백마상",
+   "xp": 50,
+   "say": "학교 꽃이 철쭉이라 4월엔 캠퍼스가 분홍색으로 덮여요.",
+   "sayEn": "The school flower is the azalea, so in April campus turns pink."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "중앙도서관에서 노트 정리 마치기",
+   "hintEn": "Finish organizing your notes at the Central Library",
+   "rx": "중앙도서관",
+   "xp": 60,
+   "say": "중간고사 앞두고는 궁동 골목도 조금 조용해져요.",
+   "sayEn": "Right before midterms, even the Gung-dong alleys get a little quieter."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🐎",
+   "t": "백마축전",
+   "en": "Baekma Festival",
+   "hint": "노천극장 공연 보고 학생회관에서 간식 사기",
+   "hintEn": "Watch a show at the open-air theater and grab a snack at the Student Hall",
+   "rx": "노천극장",
+   "xp": 70,
+   "say": "개교기념일 무렵이라 백마축전 땐 학교 생일 파티 같은 기분이에요.",
+   "sayEn": "It falls around Founding Day, so Baekma Festival feels like the school's birthday party."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "도서관 별관에서 조용한 자리 찾기",
+   "hintEn": "Find a quiet spot in the library annex",
+   "rx": "도서관 별관",
+   "xp": 70,
+   "say": "기말 끝나면 유성온천 족욕장 가서 발부터 풀어 줄 거예요.",
+   "sayEn": "After finals I'm heading to the Yuseong foot baths to rest my feet first."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "학교 본부 앞 그늘에서 잠깐 쉬어 가기",
+   "hintEn": "Rest a bit in the shade by the university headquarters",
+   "rx": "충남대학교 본부",
+   "xp": 40,
+   "say": "본부가 대덕으로 온 게 1981년 7월이래요. 한여름에 이사라니 고생했겠어요.",
+   "sayEn": "The headquarters moved to Daedeok in July 1981. Moving in midsummer must have been rough."
+  },
+  {
+   "id": "leaves",
+   "months": [
+    10,
+    11
+   ],
+   "icon": "🍂",
+   "t": "은행나무 길",
+   "en": "Ginkgo road",
+   "hint": "노란 은행잎 길 지나 인문대학까지 걷기",
+   "hintEn": "Walk the yellow ginkgo road to the College of Humanities",
+   "rx": "^인문대학$",
+   "xp": 50,
+   "say": "은행잎은 예쁜데 열매는 피해서 걸어야 해요. 그게 가을 미니 게임이에요.",
+   "sayEn": "The leaves are gorgeous, but you have to dodge the berries. It's autumn's minigame."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1
+   ],
+   "icon": "⛄",
+   "t": "겨울방학",
+   "en": "Winter break",
+   "hint": "학생생활관 들러 귀향 짐 싸는 친구 돕기",
+   "hintEn": "Help a friend pack for home at the dorms",
+   "kind": "dorm",
+   "xp": 40,
+   "say": "겨울 캠퍼스는 넓은 만큼 바람도 넓게 불어요.",
+   "sayEn": "The campus is huge, and so is the winter wind."
+  },
+  {
+   "id": "grad",
+   "months": [
+    2
+   ],
+   "icon": "🎓",
+   "t": "학위수여식",
+   "en": "Commencement",
+   "hint": "정심화국제문화회관 앞 졸업식 인파 구경하기",
+   "hintEn": "See the graduation crowd outside Jeongsimhwa International Cultural Center",
+   "rx": "정심화국제문화회관",
+   "xp": 60,
+   "say": "졸업식 날엔 백마상 앞이 사진 찍는 사람으로 꽉 차요.",
+   "sayEn": "On graduation day the White Horse Statue is packed with photographers."
+  }
  ]
 }

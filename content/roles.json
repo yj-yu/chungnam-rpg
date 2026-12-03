@@ -88,7 +88,7 @@
      "t": "충남대학교 본부에서 학생증 받기(E)",
      "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
      "en": {
-      "t": "Pick up your student ID at 충남대학교 본부 (E)",
+      "t": "Pick up your student ID at CNU Administration Building (E)",
       "say": "The line is long. The staff check each photo with a smile."
      }
     },
@@ -138,7 +138,7 @@
      "t": "공과대학 4호관 연구실 출근(E)",
      "say": "밤새 돌린 실험 결과가 나왔다. 그래프가 생각보다 예쁘다.",
      "en": {
-      "t": "Head to the lab at 공과대학 4호관 (E)",
+      "t": "Head to the lab at College of Engineering Bldg 4 (E)",
       "say": "The overnight run finished. The graph looks better than expected."
      }
     },
@@ -156,7 +156,7 @@
      "t": "산학연교육연구관에서 장비 예약 확인(E)",
      "say": "예약 시간표 옆에 누군가 \"오늘도 화이팅\"이라고 적어 두었다.",
      "en": {
-      "t": "Check the equipment booking at 산학연교육연구관 (E)",
+      "t": "Check the equipment booking at Industry-Academia Education and Research Hall (E)",
       "say": "Someone wrote \"you got this\" next to the booking sheet."
      }
     },
@@ -197,7 +197,7 @@
      "t": "충남대학교 본부에서 행사 준비 회의(E)",
      "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
      "en": {
-      "t": "Event prep meeting at 충남대학교 본부 (E)",
+      "t": "Event prep meeting at CNU Administration Building (E)",
       "say": "Seating, signs, even a rain plan. The minutes are on page three."
      }
     },
@@ -215,7 +215,7 @@
      "t": "정심화국제문화회관 음향과 조명 점검(E)",
      "say": "마이크 테스트, 하나 둘. 무대 뒤 스태프들과 눈인사를 나눈다.",
      "en": {
-      "t": "Check sound and lights at 정심화국제문화회관 (E)",
+      "t": "Check sound and lights at Jeongsimhwa International Culture Center (E)",
       "say": "Mic check, one, two. You nod to the crew backstage."
      }
     },

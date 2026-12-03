@@ -118,6 +118,66 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 5,
    "xp": 100
+  },
+  {
+   "id": "labs",
+   "t": [
+    "연구동 4곳 들여다보기",
+    "Peek into 4 research buildings"
+   ],
+   "kind": "lab",
+   "goal": 4,
+   "xp": 120
+  },
+  {
+   "id": "clubs",
+   "t": [
+    "동아리방과 체육 시설 4곳",
+    "4 club rooms and sports spots"
+   ],
+   "kind": "club",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "libs",
+   "t": [
+    "도서관 2곳 모두 들르기",
+    "Stop by all 2 libraries"
+   ],
+   "kind": "library",
+   "goal": 2,
+   "xp": 80
+  },
+  {
+   "id": "office",
+   "t": [
+    "본부와 행정 건물 2곳",
+    "2 admin buildings"
+   ],
+   "kind": "admin",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "qengr",
+   "t": [
+    "공학 계열 건물 3곳",
+    "3 engineering buildings"
+   ],
+   "rx": "공학|공대|IT|정보|전자|기계|컴퓨터",
+   "goal": 3,
+   "xp": 75
+  },
+  {
+   "id": "qarts",
+   "t": [
+    "예술, 체육 건물 5곳",
+    "5 arts and sports buildings"
+   ],
+   "rx": "예술|음악|미술|디자인|체육관",
+   "goal": 5,
+   "xp": 125
   }
  ],
  "testBuilding": "충남대학교 본부"

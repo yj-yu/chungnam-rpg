@@ -232,3 +232,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내순환버스 A노선", "Ca
   ["hum", "인문대학", "College of Humanities", "인문대학", null, 3.5],
   ["soc", "사회과학대학", "College of Social Sciences", "사회과학대학", null, 3.5]
 ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["칼국수", "Knife-cut noodle soup", "🍜", 1.15, 150], ["두부두루치기", "Spicy stir-fried tofu", "🌶️", 1.16, 130]];

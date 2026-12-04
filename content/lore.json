@@ -52,6 +52,22 @@
   {
    "t": "학교 신문을 들고 버스를 기다리면 시간이 금방 가요.",
    "en": "Waiting for the bus with the campus paper makes time fly."
+  },
+  {
+   "t": "대전 사람은 성심당 빵 봉지 들고 다니는 친구를 보면 어디 다녀왔는지 바로 알아요.",
+   "en": "In Daejeon, if a friend is carrying a Sungsimdang bread bag, you know exactly where they've been."
+  },
+  {
+   "t": "유성온천역에서 내려서 걸어오면 생각보다 멀어요. 버스 타는 게 정답이에요.",
+   "en": "Walking from Yuseong Spa Station is farther than you think. Take the bus."
+  },
+  {
+   "t": "건물마다 N, E, W, S 번호가 붙어 있어서 처음엔 지도 앱만 보고 다녀요.",
+   "en": "Every building has an N, E, W or S code, so at first I walk around staring at the map app."
+  },
+  {
+   "t": "겨울엔 바람이 캠퍼스를 쭉 훑고 지나가요. 목도리는 필수예요.",
+   "en": "In winter the wind sweeps right across campus. A scarf is a must."
   }
  ],
  "near": [
@@ -89,6 +105,66 @@
    "rx": "학생생활관",
    "t": "기숙사에서 강의동까지 걷다 보면 캠퍼스가 넓다는 게 실감나요.",
    "en": "Walking from the dorm to class, you really feel how big the campus is."
+  },
+  {
+   "rx": "공과대학",
+   "t": "공대 건물은 호관 번호로 불러요. 2호관이랑 5호관을 헷갈리면 하루가 꼬여요.",
+   "en": "The engineering buildings go by number. Mix up No. 2 and No. 5 and your whole day goes sideways."
+  },
+  {
+   "rx": "인문대학",
+   "t": "인문대 복도는 조용해서 생각이 잘 정리돼요. 리포트 마감 전날만 빼고요.",
+   "en": "The humanities hallway is quiet enough to think straight. Except the night before a paper is due."
+  },
+  {
+   "rx": "사회과학대학",
+   "t": "사회대 앞 벤치는 조별 과제 회의 장소로 인기예요. 자리 맡기가 은근 치열해요.",
+   "en": "The benches outside Social Sciences are popular for group meetings. Grabbing one is quietly competitive."
+  },
+  {
+   "rx": "경상대학",
+   "t": "경상대 앞을 지나면 발표 연습하는 소리가 들려요. 다들 정장 한 벌씩은 있는 것 같아요.",
+   "en": "Walk past Economics and Management and you hear people rehearsing presentations. Everyone seems to own one suit."
+  },
+  {
+   "rx": "약학대학",
+   "t": "약대 건물 실험실은 늘 깔끔해요. 제 책상도 저렇게 정리하고 싶어요.",
+   "en": "The pharmacy labs are always spotless. I wish my desk looked like that."
+  },
+  {
+   "rx": "수의과대학|동물병원",
+   "t": "동물병원 앞에서 보호자분들이 강아지 안고 기다리는 걸 보면 마음이 따뜻해져요.",
+   "en": "Seeing owners waiting outside the animal hospital with their dogs in their arms always warms my heart."
+  },
+  {
+   "rx": "실내체육관",
+   "t": "실내체육관에서 행사 있는 날은 근처 주차장이 일찍 차요.",
+   "en": "On event days at the indoor gym, the nearby parking fills up early."
+  },
+  {
+   "rx": "충남대학교 박물관",
+   "t": "박물관이 처음엔 도서관 한 층에서 시작했대요. 지금은 건물 하나를 다 쓰네요.",
+   "en": "They say the museum started on one floor of the library. Now it has a whole building."
+  },
+  {
+   "rx": "법학전문대학원",
+   "t": "로스쿨 건물 불은 밤늦게까지 꺼지질 않아요. 지나가다 괜히 응원하게 돼요.",
+   "en": "The law school lights stay on late into the night. I end up quietly cheering them on as I pass."
+  },
+  {
+   "rx": "예술대학",
+   "t": "예술대 쪽에서 악기 연습 소리가 들리면 걸음이 저절로 느려져요.",
+   "en": "When instrument practice drifts over from the arts college, my steps slow down on their own."
+  },
+  {
+   "rx": "농업생명과학대학|농대",
+   "t": "농대 쪽은 온실이랑 실습장이 있어서 캠퍼스 안에 작은 농장이 있는 느낌이에요.",
+   "en": "The agriculture side has greenhouses and practice fields, like a small farm inside campus."
+  },
+  {
+   "rx": "한누리회관",
+   "t": "한누리회관은 서류 일 보러 오는 곳이에요. 창구 앞에서 번호표 들고 기다려요.",
+   "en": "Hannuri Hall is where you come to sort out paperwork. Number ticket in hand, you wait your turn."
   }
  ],
  "seasons": [

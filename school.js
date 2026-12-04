@@ -234,3 +234,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내순환버스 A노선", "Ca
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["칼국수", "Knife-cut noodle soup", "🍜", 1.15, 150], ["두부두루치기", "Spicy stir-fried tofu", "🌶️", 1.16, 130]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 학교 위키백과와 개교 기념 자료에 외관 설명이 거의 없어 본부, 도서관, 국제문화회관만 정하고 나머지는 섞기(자료 적음)
+window.SCHOOL.facades = { mix: {brick:.45, ribbon:.4, stone:.1, glass:.05}, names: [["충남대학교 본부","stone"], ["중앙도서관","stone"], ["정심화국제문화회관","stone"], ["산학연교육연구관","glass"], ["TIPS타운","glass"]], tint: {brick:"#ffffff"} };

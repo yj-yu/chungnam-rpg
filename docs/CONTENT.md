@@ -18,3 +18,4 @@
 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처에 아래 공개 자료를 더해 새로 썼다. 문장은 옮기지 않았다.
 - 영탑지(한빛의 길 위쪽 정원, 성년의 날 입수 전통과 요즘 줄어든 사정), 충대석탑(정림사지 오층석탑 재현, 박물관의 정림사지 발굴), 교시탑(20.2m, 1984년 시계탑에서 1995년 교시탑으로), 조각공원 별명 막동(막걸리 동산) 유래: 충남대 웹진 https://webzine.cnuwebzine.co.kr/vol_335/menu3sub1.php?pageCode=C01
 - 마스코트 차차(70년 세계여행 설정): https://www.segye.com/newsView/20231101523349
+- 동아리(농구): 데일리벳 「제10회 전국수의학도농구대회 VBL 개최, 충남대 BULLS 최초 우승」 https://www.dailyvet.co.kr/news/college/290775 (사진, 보드게임, 요리 칸은 확인 못 해 기본 천막)

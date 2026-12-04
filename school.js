@@ -215,7 +215,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "arch", "at": [-175, 387], "name": ["충남대학교 정문", "CNU Main Gate"], "plate": ["충남대학교", "CHUNGNAM NATIONAL UNIVERSITY"], "about": ["충남대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "CNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [-266, 805], "name": ["충남대학교 정문", "CNU Main Gate"], "plate": ["충남대학교", "CHUNGNAM NATIONAL UNIVERSITY"], "about": ["두 다리가 비스듬히 올라가 꼭대기에서 만나는 뾰족한 A자 아치가 대학로 쪽 길을 넘어요. 분홍빛 도는 돌빛이에요.", "A pointed A-shaped arch whose two leaning legs meet at the top spans the road on the Daehak-ro side, in pinkish stone."], "w": 22, "parts": [{"t": "shape", "pts": [[-10.5, 0], [-7.6, 0], [0, 12.6], [7.6, 0], [10.5, 0], [0, 15.8]], "d": 2.4, "p": [0, 0, 0], "c": "#cfa995"}, {"t": "box", "s": [3.6, 0.6, 3], "p": [9.1, 0.3, 0], "c": "#b99484", "m": 1}, {"t": "plate", "s": [4.6, 0.9], "p": [0, 9.4, 1.22], "bg": "#cfa995", "fg": "#3a2620"}]},
  {"id": "motto", "kind": "clocktower", "at": [-266, -58.9], "name": ["교시탑", "Motto Tower"], "about": ["교시 창의, 개발, 봉사를 상징하는 세 면의 탑. 높이가 20.2미터예요.", "A three-sided tower for the motto of creativity, development and service. It stands 20.2 meters tall."], "sides": 3, "h": 20.2, "r": 2.2, "cap": "flat"},
  {"id": "pagoda", "kind": "pagoda", "at": [-209.2, 83.7], "name": ["충대석탑", "CNU Stone Pagoda"], "about": ["백제 정림사지 5층 석탑을 본떠 도서관 앞에 세운 탑이에요.", "A replica of the Baekje-era Jeongnimsa five-story pagoda, set in front of the library."], "floors": 5, "size": 1.1, "model": "models/landmarks/pagoda.json", "mh": 8.3}
 ];

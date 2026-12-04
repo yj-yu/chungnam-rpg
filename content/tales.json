@@ -274,5 +274,27 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "수의과대학 밴드 동아리 천둥새",
+   "d": "40년 넘게 이어 온 밴드. 실습이 끝난 저녁에 합주실로 모인다.",
+   "en": {
+    "n": "Vet college band Cheondungsae",
+    "d": "A band with over forty years behind it. Members gather in the practice room after evening labs."
+   }
+  },
+  null,
+  null,
+  null,
+  {
+   "n": "천체관측 동아리 별누리",
+   "d": "천문우주과학과 학생들이 꾸린다. 관측 행사 날엔 망원경 앞에 줄이 길다.",
+   "en": {
+    "n": "Stargazing club Byeolnuri",
+    "d": "Run by astronomy and space science students. On public viewing nights the line at the telescope gets long."
+   }
+  },
+  null
  ]
 }

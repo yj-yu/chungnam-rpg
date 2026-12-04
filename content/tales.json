@@ -140,5 +140,139 @@
   {"id": "azalea", "icon": "🌺", "n": "철쭉 꽃잎", "d": "학교 꽃 철쭉. 봄 캠퍼스를 분홍으로 물들인다.", "at": {"area": "^반도지$", "spot": "pond"}, "en": {"n": "Royal azalea petal", "d": "The school flower, painting the spring campus pink."}},
   {"id": "paper", "icon": "📰", "n": "충대신문", "d": "1954년 10월 창간한 학교 신문. 영자 신문 Chungdae Post도 있다.", "at": {"near": "^제1학생회관$"}, "en": {"n": "Chungdae Sinmun", "d": "The campus paper, first published in October 1954. There's an English paper too, the Chungdae Post."}},
   {"id": "festival", "icon": "🎉", "n": "백마축전 깃발", "d": "5월 개교기념일 무렵 열리는 백마축전의 작은 깃발.", "at": {"near": "^노천극장$"}, "en": {"n": "Baekma Festival flag", "d": "A little flag from the Baekma Festival, held around Founding Day in May."}}
+ ],
+ "folks": [
+  {
+   "id": "chacha_suit",
+   "icon": "🐴",
+   "n": "차차 탈 쓴 응원단원",
+   "role": "백마상 앞에서 신입생을 맞는 마스코트 탈 응원단",
+   "at": {
+    "near": "^백마상$",
+    "spot": "gate"
+   },
+   "trail": "baekma",
+   "find": "horseshoe",
+   "lines": [
+    "히히힝! 나 차차야. 70년 동안 세계여행 하다가 개교 70주년에 돌아왔어.",
+    "신입생 단체 사진은 대개 이 백마상 앞에서 찍어. 은행나무, 철쭉이랑 같이 학교 상징이거든.",
+    "여행 다니다 편자 하나를 흘렸는데, 이 근처 어딘가 있을 거야. 시험 전날 주머니에 넣으면 든든해.",
+    "탈 안은 좀 덥지만 괜찮아. 다들 웃어 주니까."
+   ],
+   "en": {
+    "n": "Cheer squad member in the Chacha suit",
+    "role": "A cheer squad member in the mascot suit greeting freshmen at the white horse",
+    "lines": [
+     "Neigh! I'm Chacha. I traveled the world for 70 years and came back for the school's 70th anniversary.",
+     "Freshman group photos are usually taken at this white horse. It's a school symbol along with ginkgo and royal azalea.",
+     "I dropped a horseshoe on my travels, somewhere around here. Keep it in your pocket the night before an exam.",
+     "It's a little hot in this suit, but that's fine. Everyone smiles at me."
+    ]
+   }
+  },
+  {
+   "id": "yeongtap_alum",
+   "icon": "🌊",
+   "n": "영탑지 졸업생 선배",
+   "role": "성년의 날 이야기를 들려주러 들른 졸업생",
+   "at": {
+    "area": "^영탑지$",
+    "spot": "pond2"
+   },
+   "trail": "baekma",
+   "find": "towel",
+   "lines": [
+    "우리 땐 성년의 날이면 이 연못에 뛰어들었어. 미성년 시절을 씻어 낸다는 뜻이라더라.",
+    "요즘은 안전 때문에 거의 안 해. 그게 맞지. 발 담그는 상상만 해도 충분해.",
+    "정원의 석탑은 부여 정림사지 오층석탑을 본떴어. 우리 박물관이 정림사지 발굴을 맡았던 인연이래.",
+    "수건 하나 챙겨 가. 그리고 막동까지 걸어 봐. 이름 사연이 재밌거든."
+   ],
+   "en": {
+    "n": "Yeongtapji alumna",
+    "role": "A graduate stopping by to tell the Coming-of-Age Day story",
+    "lines": [
+     "In my day, on Coming-of-Age Day we jumped into this pond. They said it washed off your underage years.",
+     "Hardly anyone does it now, for safety. That's right. Imagining dipping your toes is enough.",
+     "The stone pagoda in the garden copies the five-story pagoda at Jeongnimsa in Buyeo. Our museum led that excavation.",
+     "Take a towel. Then walk to Makdong. The story behind the name is fun."
+    ]
+   }
+  },
+  {
+   "id": "clock_alum",
+   "icon": "🕰️",
+   "n": "교시탑 종소리 기억하는 동문",
+   "role": "도서관 앞에서 옛 시계탑 이야기를 하는 80년대 학번",
+   "at": {
+    "near": "^충남대학교 중앙도서관$"
+   },
+   "trail": "daedeok",
+   "find": "chime",
+   "lines": [
+    "저 뒤 교시탑 보이지? 20.2m야. 원래는 1984년 대덕 이전을 기념한 시계탑이었어.",
+    "정각마다 종이 울렸어. 수업 끝나는 소리보다 그 종소리가 더 반가웠지.",
+    "학교가 보문산 기슭에서 하나씩 이사 오던 시절이야. 본부는 1981년에 제일 늦게 왔고.",
+    "이사 이야기 따라 박물관까지 걸어 봐. 종소리 담은 작은 종도 이 근처에 있어."
+   ],
+   "en": {
+    "n": "Alum who remembers the clock tower bell",
+    "role": "An 80s alum telling the old clock tower story outside the library",
+    "lines": [
+     "See the motto tower back there? 20.2 m. It was first a clock tower marking the 1984 move to Daedeok.",
+     "The bell rang every hour. We liked that sound more than the end-of-class bell.",
+     "That was when the school was moving here piece by piece from the foot of Bomunsan. Headquarters came last, in 1981.",
+     "Follow the moving story to the museum. There's a little bell that holds the chime somewhere near here."
+    ]
+   }
+  },
+  {
+   "id": "festa_stage",
+   "icon": "🎭",
+   "n": "노천극장 백마축전 스태프",
+   "role": "축전 공연 조명을 다는 동아리 연합 스태프",
+   "at": {
+    "near": "^노천극장$"
+   },
+   "find": "festival",
+   "lines": [
+    "5월 개교기념일 무렵이 백마축전이에요. 지금 조명 거는 중!",
+    "해 지고 나서 여기서 공연 보면 같은 자리인데 분위기가 확 달라요.",
+    "깃발 하나가 바람에 날아갔어요. 주우면 축전 기념으로 가져요."
+   ],
+   "en": {
+    "n": "Baekma Festival stage crew",
+    "role": "A club alliance crew member hanging lights for festival shows",
+    "lines": [
+     "Around Founding Day in May it's the Baekma Festival. I'm hanging lights now!",
+     "Watch a show here after sunset and the same seats feel completely different.",
+     "A flag blew away. If you pick it up, keep it as a festival souvenir."
+    ]
+   }
+  },
+  {
+   "id": "hakgwan_reporter",
+   "icon": "🗞️",
+   "n": "학생회관 앞 신문 배부 기자",
+   "role": "점심시간마다 충대신문을 나눠 주는 학생 기자",
+   "at": {
+    "near": "^제1학생회관$"
+   },
+   "trail": "hanbit",
+   "find": "paper",
+   "lines": [
+    "신문 한 부 가져가세요! 충대신문은 1954년 10월에 창간했어요. 영자 신문 Chungdae Post도 있고요.",
+    "하루의 첫 결정은 점심 메뉴 확인이죠. 저는 배부 끝나고 먹어요.",
+    "축전 때는 여기가 사람으로 꽉 차요. 그날은 신문이 금방 동나요."
+   ],
+   "en": {
+    "n": "Student reporter handing out papers",
+    "role": "A reporter who hands out the campus paper every lunchtime",
+    "lines": [
+     "Take a copy! The Chungdae Sinmun started in October 1954. There's the English Chungdae Post too.",
+     "The first decision of the day is checking the lunch menu. I eat after I finish handing these out.",
+     "During the festival this spot is packed. Papers run out fast that day."
+    ]
+   }
+  }
  ]
 }

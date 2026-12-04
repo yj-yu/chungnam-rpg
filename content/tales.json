@@ -129,17 +129,17 @@
   }
  ],
  "finds": [
-  {"id": "horseshoe", "icon": "🧲", "n": "백마 편자", "d": "백마상 둘레에서 찾은 반짝이는 편자. 행운의 상징이라 시험 전날 주머니에 넣는다.", "at": {"near": "^백마상$", "spot": "gate"}, "en": {"n": "White horse shoe", "d": "A shiny horseshoe found by the white horse. A lucky charm for your pocket the night before an exam."}},
-  {"id": "chacha", "icon": "✈️", "n": "차차의 여행 엽서", "d": "70년 세계여행을 다녔다는 차차가 보낸 엽서. 소인이 70개쯤 찍혀 있다.", "at": {"near": "^충남대학교 본부$"}, "en": {"n": "Chacha's postcard", "d": "A postcard from Chacha, back from a 70 year world trip. It has about 70 postmarks."}},
-  {"id": "ginkgo", "icon": "🍁", "n": "은행잎", "d": "학교 나무 은행나무 잎. 가을 한빛의 길에서 제일 많이 떨어진다.", "at": {"c": [-175, 387]}, "en": {"n": "Ginkgo leaf", "d": "A leaf from the school tree, falling thickest on Hanbit Road in autumn."}},
-  {"id": "towel", "icon": "🧺", "n": "성년의 날 수건", "d": "영탑지에 뛰어들던 시절 꼭 챙겼다는 수건. 지금은 발만 닦는 용도.", "at": {"area": "^영탑지$", "spot": "pond2"}, "en": {"n": "Coming of Age towel", "d": "The towel people brought back when they jumped into Yeongtapji. Now it's just for drying your feet."}},
-  {"id": "pagoda", "icon": "🗼", "n": "작은 석탑 모형", "d": "정림사지 오층석탑을 본뜬 충대석탑의 손바닥 모형.", "at": {"area": "^영탑지$", "spot": "pond2"}, "en": {"n": "Mini pagoda", "d": "A palm sized model of the CNU pagoda, itself a copy of the Jeongnimsa five story pagoda."}},
-  {"id": "tofu", "icon": "🍶", "n": "막동 두부 접시", "d": "막걸리 동산의 시작을 함께한 두부 한 접시. 음료는 각자 알아서.", "at": {"area": "^조각공원$", "poi": "^조각공원$"}, "en": {"n": "Makdong tofu plate", "d": "A plate of tofu, there since Makgeolli Hill began. Drinks are up to you."}},
-  {"id": "chime", "icon": "🔔", "n": "시계탑 종소리", "d": "교시탑이 시계탑이던 시절 정각마다 울리던 종소리를 담은 작은 종.", "at": {"near": "^충남대학교 중앙도서관$"}, "en": {"n": "Clock tower chime", "d": "A little bell holding the hourly chime from when the Motto Tower was a clock tower."}},
-  {"id": "beetle", "icon": "🪲", "n": "곤충 표본 카드", "d": "자연사박물관 표본 4,513점 가운데 하나를 그린 카드.", "at": {"near": "^자연사박물관$"}, "en": {"n": "Insect specimen card", "d": "A card showing one of the Natural History Museum's 4,513 specimens."}},
-  {"id": "azalea", "icon": "🌺", "n": "철쭉 꽃잎", "d": "학교 꽃 철쭉. 봄 캠퍼스를 분홍으로 물들인다.", "at": {"area": "^반도지$", "spot": "pond"}, "en": {"n": "Royal azalea petal", "d": "The school flower, painting the spring campus pink."}},
-  {"id": "paper", "icon": "📰", "n": "충대신문", "d": "1954년 10월 창간한 학교 신문. 영자 신문 Chungdae Post도 있다.", "at": {"near": "^제1학생회관$"}, "en": {"n": "Chungdae Sinmun", "d": "The campus paper, first published in October 1954. There's an English paper too, the Chungdae Post."}},
-  {"id": "festival", "icon": "🎉", "n": "백마축전 깃발", "d": "5월 개교기념일 무렵 열리는 백마축전의 작은 깃발.", "at": {"near": "^노천극장$"}, "en": {"n": "Baekma Festival flag", "d": "A little flag from the Baekma Festival, held around Founding Day in May."}}
+  {"id": "horseshoe", "icon": "🧲", "n": "백마 편자", "d": "백마상 둘레에서 찾은 반짝이는 편자. 행운의 상징이라 시험 전날 주머니에 넣는다.", "h": "신입생 단체 사진을 찍는 흰 말 곁", "at": {"near": "^백마상$", "spot": "gate"}, "en": {"n": "White horse shoe", "d": "A shiny horseshoe found by the white horse. A lucky charm for your pocket the night before an exam.", "h": "Beside the white horse where freshmen pose for group photos"}},
+  {"id": "chacha", "icon": "✈️", "n": "차차의 여행 엽서", "d": "70년 세계여행을 다녔다는 차차가 보낸 엽서. 소인이 70개쯤 찍혀 있다.", "h": "마지막으로 이사 온 학교 살림 건물", "at": {"near": "^충남대학교 본부$"}, "en": {"n": "Chacha's postcard", "d": "A postcard from Chacha, back from a 70 year world trip. It has about 70 postmarks.", "h": "The admin building that moved in last of all"}},
+  {"id": "ginkgo", "icon": "🍁", "n": "은행잎", "d": "학교 나무 은행나무 잎. 가을 한빛의 길에서 제일 많이 떨어진다.", "h": "가을이면 노랗게 물드는 도서관 가는 길", "at": {"c": [-175, 387]}, "en": {"n": "Ginkgo leaf", "d": "A leaf from the school tree, falling thickest on Hanbit Road in autumn.", "h": "The road to the library that turns yellow in autumn"}},
+  {"id": "towel", "icon": "🧺", "n": "성년의 날 수건", "d": "영탑지에 뛰어들던 시절 꼭 챙겼다는 수건. 지금은 발만 닦는 용도.", "h": "성년의 날마다 뛰어들던 연못가", "at": {"area": "^영탑지$", "spot": "pond2"}, "en": {"n": "Coming of Age towel", "d": "The towel people brought back when they jumped into Yeongtapji. Now it's just for drying your feet.", "h": "The pond people jumped into on Coming of Age Day"}},
+  {"id": "pagoda", "icon": "🗼", "n": "작은 석탑 모형", "d": "정림사지 오층석탑을 본뜬 충대석탑의 손바닥 모형.", "h": "백제 돌탑을 본뜬 탑이 선 정원", "at": {"area": "^영탑지$", "spot": "pond2"}, "en": {"n": "Mini pagoda", "d": "A palm sized model of the CNU pagoda, itself a copy of the Jeongnimsa five story pagoda.", "h": "The garden with a copy of a Baekje stone pagoda"}},
+  {"id": "tofu", "icon": "🍶", "n": "막동 두부 접시", "d": "막걸리 동산의 시작을 함께한 두부 한 접시. 음료는 각자 알아서.", "h": "막걸리 별명이 붙은 조각 동산", "at": {"area": "^조각공원$", "poi": "^조각공원$"}, "en": {"n": "Makdong tofu plate", "d": "A plate of tofu, there since Makgeolli Hill began. Drinks are up to you.", "h": "The sculpture hill nicknamed after makgeolli"}},
+  {"id": "chime", "icon": "🔔", "n": "시계탑 종소리", "d": "교시탑이 시계탑이던 시절 정각마다 울리던 종소리를 담은 작은 종.", "h": "20m 넘는 탑이 뒤에 선 책의 집", "at": {"near": "^충남대학교 중앙도서관$"}, "en": {"n": "Clock tower chime", "d": "A little bell holding the hourly chime from when the Motto Tower was a clock tower.", "h": "The house of books with a 20 m tower behind it"}},
+  {"id": "beetle", "icon": "🪲", "n": "곤충 표본 카드", "d": "자연사박물관 표본 4,513점 가운데 하나를 그린 카드.", "h": "표본 4천여 점이 모인 박물관", "at": {"near": "^자연사박물관$"}, "en": {"n": "Insect specimen card", "d": "A card showing one of the Natural History Museum's 4,513 specimens.", "h": "The museum holding over four thousand specimens"}},
+  {"id": "azalea", "icon": "🌺", "n": "철쭉 꽃잎", "d": "학교 꽃 철쭉. 봄 캠퍼스를 분홍으로 물들인다.", "h": "교양동 수업 사이 잠깐 도는 물가", "at": {"area": "^반도지$", "spot": "pond"}, "en": {"n": "Royal azalea petal", "d": "The school flower, painting the spring campus pink.", "h": "The pond loop between liberal arts classes"}},
+  {"id": "paper", "icon": "📰", "n": "충대신문", "d": "1954년 10월 창간한 학교 신문. 영자 신문 Chungdae Post도 있다.", "h": "점심마다 신문을 나눠 주는 회관 앞", "at": {"near": "^제1학생회관$"}, "en": {"n": "Chungdae Sinmun", "d": "The campus paper, first published in October 1954. There's an English paper too, the Chungdae Post.", "h": "Outside the hall where papers are handed out at lunch"}},
+  {"id": "festival", "icon": "🎉", "n": "백마축전 깃발", "d": "5월 개교기념일 무렵 열리는 백마축전의 작은 깃발.", "h": "해 지면 분위기가 바뀌는 야외 무대", "at": {"near": "^노천극장$"}, "en": {"n": "Baekma Festival flag", "d": "A little flag from the Baekma Festival, held around Founding Day in May.", "h": "The outdoor stage that changes mood after sunset"}}
  ],
  "folks": [
   {
@@ -159,6 +159,10 @@
     "여행 다니다 편자 하나를 흘렸는데, 이 근처 어딘가 있을 거야. 시험 전날 주머니에 넣으면 든든해.",
     "탈 안은 좀 덥지만 괜찮아. 다들 웃어 주니까."
    ],
+   "after": [
+    "노천극장까지 다녀왔구나! 탈 안이 더워도 신입생들 웃는 거 보면 다 잊어.",
+    "해 진 뒤에 노천극장 공연 한 번 봐. 낮에 지나간 자리가 딴 데 같아."
+   ],
    "en": {
     "n": "Cheer squad member in the Chacha suit",
     "role": "A cheer squad member in the mascot suit greeting freshmen at the white horse",
@@ -167,6 +171,10 @@
      "Freshman group photos are usually taken at this white horse. It's a school symbol along with ginkgo and royal azalea.",
      "I dropped a horseshoe on my travels, somewhere around here. Keep it in your pocket the night before an exam.",
      "It's a little hot in this suit, but that's fine. Everyone smiles at me."
+    ],
+    "after": [
+     "You made it to the open-air theater! It's hot inside this suit, but the freshmen's smiles make up for it.",
+     "Catch a show at the open-air theater after dark. The spot you passed by day turns into somewhere else."
     ]
    }
   },
@@ -187,6 +195,10 @@
     "정원의 석탑은 부여 정림사지 오층석탑을 본떴어. 우리 박물관이 정림사지 발굴을 맡았던 인연이래.",
     "수건 하나 챙겨 가. 그리고 막동까지 걸어 봐. 이름 사연이 재밌거든."
    ],
+   "after": [
+    "다 걸었어? 영탑지 지날 때 수건 챙기고 싶진 않았지? 요즘은 발만 담그면 돼.",
+    "막동에서 두부 한 접시 놓고 떠들던 밤이 제일 그립더라. 너도 그런 밤 하나쯤 만들어 둬."
+   ],
    "en": {
     "n": "Yeongtapji alumna",
     "role": "A graduate stopping by to tell the Coming-of-Age Day story",
@@ -195,6 +207,10 @@
      "Hardly anyone does it now, for safety. That's right. Imagining dipping your toes is enough.",
      "The stone pagoda in the garden copies the five-story pagoda at Jeongnimsa in Buyeo. Our museum led that excavation.",
      "Take a towel. Then walk to Makdong. The story behind the name is fun."
+    ],
+    "after": [
+     "Done with the walk? Didn't feel like grabbing a towel at Yeongtapji, did you? These days you just dip your feet.",
+     "What I miss most are the nights talking over a plate of tofu at Makdong. Make one of those nights for yourself."
     ]
    }
   },
@@ -214,6 +230,10 @@
     "학교가 보문산 기슭에서 하나씩 이사 오던 시절이야. 본부는 1981년에 제일 늦게 왔고.",
     "이사 이야기 따라 박물관까지 걸어 봐. 종소리 담은 작은 종도 이 근처에 있어."
    ],
+   "after": [
+    "자연사박물관까지 보고 왔군. 우리 때 그 자리에 뭐가 있었는지 나도 가물가물해.",
+    "정각에 교시탑 앞에 서 봐. 종은 안 울려도 귀가 먼저 기다리게 되더라."
+   ],
    "en": {
     "n": "Alum who remembers the clock tower bell",
     "role": "An 80s alum telling the old clock tower story outside the library",
@@ -222,6 +242,10 @@
      "The bell rang every hour. We liked that sound more than the end-of-class bell.",
      "That was when the school was moving here piece by piece from the foot of Bomunsan. Headquarters came last, in 1981.",
      "Follow the moving story to the museum. There's a little bell that holds the chime somewhere near here."
+    ],
+    "after": [
+     "You saw the Natural History Museum too. Honestly, I can't remember what stood there in my day.",
+     "Stand by the tower on the hour. No bell rings now, but your ears still wait for one."
     ]
    }
   },
@@ -264,6 +288,10 @@
     "하루의 첫 결정은 점심 메뉴 확인이죠. 저는 배부 끝나고 먹어요.",
     "축전 때는 여기가 사람으로 꽉 차요. 그날은 신문이 금방 동나요."
    ],
+   "after": [
+    "학생회관까지 오셨네요. 마침 이번 호 나왔어요. 한 부 가져가세요.",
+    "가을 한빛의 길 은행잎 사진은 다음 호 표지 후보예요. 잘 나오면 신문사로 보내 주세요."
+   ],
    "en": {
     "n": "Student reporter handing out papers",
     "role": "A reporter who hands out the campus paper every lunchtime",
@@ -271,6 +299,10 @@
      "Take a copy! The Chungdae Sinmun started in October 1954. There's the English Chungdae Post too.",
      "The first decision of the day is checking the lunch menu. I eat after I finish handing these out.",
      "During the festival this spot is packed. Papers run out fast that day."
+    ],
+    "after": [
+     "You made it to the Student Center. The new issue just came out. Take a copy.",
+     "Autumn ginkgo shots on Hanbit Road are cover candidates for the next issue. Send us a good one."
     ]
    }
   }

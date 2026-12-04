@@ -233,5 +233,70 @@
    "say": "졸업식 날엔 백마상 앞이 사진 찍는 사람으로 꽉 차요.",
    "sayEn": "On graduation day the White Horse Statue is packed with photographers."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "백마상 앞 단체 사진에서 눈을 감지 않는다.",
+    "en": "You won't blink in the group photo at the White Horse Statue."
+   },
+   {
+    "t": "궁동 골목 밥집에 오늘은 기다림 없이 들어간다.",
+    "en": "No wait at the Gungdong alley restaurants today."
+   },
+   {
+    "t": "한빛의 길 은행 열매를 하나도 안 밟고 지나간다.",
+    "en": "You make it down Hanbit Road without stepping on a single ginkgo nut."
+   },
+   {
+    "t": "영탑지 물가에 앉아 있으면 미뤄 둔 연락이 먼저 온다.",
+    "en": "Sit by Yeongtapji and the message you've been putting off arrives first."
+   },
+   {
+    "t": "교시탑 그림자가 도서관 입구를 가리킨다. 공부가 잘되는 날.",
+    "en": "The tower's shadow points at the library door. A good day to study."
+   },
+   {
+    "t": "어은동산에 오르면 대덕 하늘이 활짝 열린다.",
+    "en": "Climb Eoeun hill and the Daedeok sky opens wide."
+   }
+  ],
+  "items": [
+   {
+    "i": "🐎",
+    "n": "백마 편자",
+    "en": {
+     "n": "White horse shoe"
+    }
+   },
+   {
+    "i": "🍂",
+    "n": "은행잎 책갈피",
+    "en": {
+     "n": "Ginkgo leaf bookmark"
+    }
+   },
+   {
+    "i": "📰",
+    "n": "충대신문 한 부",
+    "en": {
+     "n": "A copy of the Chungdae Sinmun"
+    }
+   },
+   {
+    "i": "✈️",
+    "n": "차차의 여행 엽서",
+    "en": {
+     "n": "Chacha's travel postcard"
+    }
+   },
+   {
+    "i": "♨️",
+    "n": "유성온천 족욕 수건",
+    "en": {
+     "n": "Yuseong hot spring foot bath towel"
+    }
+   }
+  ]
+ }
 }

@@ -9,43 +9,86 @@
    "xp": 70,
    "steps": [
     {
-     "at": {"near": "^백마상$", "spot": "gate"},
+     "at": {
+      "near": "^백마상$",
+      "spot": "gate"
+     },
      "n": "백마상",
      "t": "은행나무, 철쭉과 함께 학교를 상징하는 백마. 신입생 단체 사진은 대개 여기서 찍는다. 마스코트 차차는 70년 세계여행을 마치고 개교 70주년에 돌아왔다는 설정이다.",
-     "en": {"n": "White Horse Statue", "t": "Along with the ginkgo and the royal azalea, the white horse stands for the school. Most freshman group photos are taken here. The mascot Chacha supposedly came home for the 70th anniversary after a 70 year trip around the world."}
+     "en": {
+      "n": "White Horse Statue",
+      "t": "Along with the ginkgo and the royal azalea, the white horse stands for the school. Most freshman group photos are taken here. The mascot Chacha supposedly came home for the 70th anniversary after a 70 year trip around the world."
+     }
     },
     {
-     "at": {"area": "^영탑지$", "spot": "pond2"},
+     "at": {
+      "area": "^영탑지$",
+      "spot": "pond2"
+     },
      "n": "영탑지",
      "t": "성년의 날이면 충대생이 이 연못에 뛰어드는 전통이 있었다. 미성년 시절을 씻어 낸다는 뜻이라는 말도 있다. 요즘은 안전 때문에 뛰어드는 사람이 많이 줄었으니 발만 담그는 상상으로 대신하자.",
-     "en": {"n": "Yeongtapji Pond", "t": "On Coming of Age Day, CNU students used to jump into this pond. Some say it washes away your underage years. These days far fewer jump in for safety reasons, so just imagine dipping a toe."}
+     "en": {
+      "n": "Yeongtapji Pond",
+      "t": "On Coming of Age Day, CNU students used to jump into this pond. Some say it washes away your underage years. These days far fewer jump in for safety reasons, so just imagine dipping a toe."
+     }
     },
     {
-     "at": {"area": "^영탑지$", "spot": "pond2"},
+     "at": {
+      "area": "^영탑지$",
+      "spot": "pond2"
+     },
      "n": "충대석탑",
      "t": "영탑지 정원에는 부여 정림사지 오층석탑을 본뜬 탑이 있다. 이 학교 박물관이 정림사지 발굴을 맡았던 인연이다.",
-     "en": {"n": "CNU Stone Pagoda", "t": "The Yeongtapji garden has a replica of the five story stone pagoda at Jeongnimsa Temple Site in Buyeo. The school museum once led the excavation there."}
+     "en": {
+      "n": "CNU Stone Pagoda",
+      "t": "The Yeongtapji garden has a replica of the five story stone pagoda at Jeongnimsa Temple Site in Buyeo. The school museum once led the excavation there."
+     }
     },
     {
-     "at": {"area": "^조각공원$", "poi": "^조각공원$"},
+     "at": {
+      "area": "^조각공원$",
+      "poi": "^조각공원$"
+     },
      "n": "막동",
      "t": "정식 이름은 조각공원이지만 다들 막동, 막걸리 동산이라 부른다. 주머니 가벼운 학생들이 싼 막걸리와 두부를 사 와 둘러앉던 데서 나온 이름이다.",
-     "en": {"n": "Makdong", "t": "Officially the Sculpture Park, but everyone calls it Makdong, Makgeolli Hill. The name comes from students on tight budgets sitting in a circle with cheap rice wine and tofu."}
+     "en": {
+      "n": "Makdong",
+      "t": "Officially the Sculpture Park, but everyone calls it Makdong, Makgeolli Hill. The name comes from students on tight budgets sitting in a circle with cheap rice wine and tofu."
+     }
     },
     {
-     "at": {"near": "^노천극장$"},
+     "at": {
+      "near": "^노천극장$"
+     },
      "n": "노천극장",
      "t": "사회과학대학 쪽 길가에 있는 야외 무대. 해 지고 나서 여기서 공연을 보면 같은 자리도 분위기가 확 달라진다.",
-     "en": {"n": "Open Air Theater", "t": "An outdoor stage by the College of Social Sciences. Catch a show here after sunset and the same spot feels completely different."}
+     "en": {
+      "n": "Open Air Theater",
+      "t": "An outdoor stage by the College of Social Sciences. Catch a show here after sunset and the same spot feels completely different."
+     }
     }
    ],
    "quiz": {
     "q": "충남대 학생들이 조각공원을 부르는 별명은?",
-    "o": ["막동", "백마동산", "교양동"],
+    "o": [
+     "막동",
+     "백마동산",
+     "교양동"
+    ],
     "a": 0,
-    "en": {"q": "What do CNU students call the Sculpture Park?", "o": ["Makdong", "White Horse Hill", "Gyoyangdong"]}
+    "en": {
+     "q": "What do CNU students call the Sculpture Park?",
+     "o": [
+      "Makdong",
+      "White Horse Hill",
+      "Gyoyangdong"
+     ]
+    }
    },
-   "en": {"n": "From the White Horse to Makdong", "intro": "CNU has a white horse, an old tradition of jumping into a pond, and a hill named after makgeolli. Follow the stories students have passed down."}
+   "en": {
+    "n": "From the White Horse to Makdong",
+    "intro": "CNU has a white horse, an old tradition of jumping into a pond, and a hill named after makgeolli. Follow the stories students have passed down."
+   }
   },
   {
    "id": "daedeok",
@@ -55,37 +98,71 @@
    "xp": 80,
    "steps": [
     {
-     "at": {"near": "^충남대학교 본부$"},
+     "at": {
+      "near": "^충남대학교 본부$"
+     },
      "n": "대학 본부",
      "t": "단과대학이 먼저 옮겨 오고, 1981년 7월 본부가 마지막으로 이 자리에 왔다. 공사는 정문이 아니라 후문부터 시작했다. 그때는 정문 쪽이 아직 개발이 덜 되어 있었다.",
-     "en": {"n": "University Headquarters", "t": "The colleges moved first, and the headquarters arrived here last in July 1981. Construction started from the back gate, not the front, because the main gate side wasn't developed yet."}
+     "en": {
+      "n": "University Headquarters",
+      "t": "The colleges moved first, and the headquarters arrived here last in July 1981. Construction started from the back gate, not the front, because the main gate side wasn't developed yet."
+     }
     },
     {
-     "at": {"near": "^충남대학교 중앙도서관$"},
+     "at": {
+      "near": "^충남대학교 중앙도서관$"
+     },
      "n": "중앙도서관과 교시탑",
      "t": "1953년 문을 연 도서관에 책이 130만 권쯤 있다. 뒤편의 20.2m 교시탑은 원래 1984년 대덕 이전을 기념한 시계탑이었고, 정각마다 종을 울렸다.",
-     "en": {"n": "Central Library and Motto Tower", "t": "Opened in 1953, the library holds about 1.3 million books. The 20.2 m Motto Tower behind it began as a clock tower in 1984 to mark the move to Daedeok, ringing a bell every hour."}
+     "en": {
+      "n": "Central Library and Motto Tower",
+      "t": "Opened in 1953, the library holds about 1.3 million books. The 20.2 m Motto Tower behind it began as a clock tower in 1984 to mark the move to Daedeok, ringing a bell every hour."
+     }
     },
     {
-     "at": {"near": "^충남대학교 박물관$"},
+     "at": {
+      "near": "^충남대학교 박물관$"
+     },
      "n": "박물관",
      "t": "1968년 도서관 1층 한쪽에서 시작해 32년 만인 2000년에 제 건물을 얻었다. 학교가 이사 다니는 동안 박물관도 셋방살이를 했던 셈이다.",
-     "en": {"n": "University Museum", "t": "It started in a corner of the library's first floor in 1968 and got its own building 32 years later, in 2000. While the school moved around, the museum was renting a room too."}
+     "en": {
+      "n": "University Museum",
+      "t": "It started in a corner of the library's first floor in 1968 and got its own building 32 years later, in 2000. While the school moved around, the museum was renting a room too."
+     }
     },
     {
-     "at": {"near": "^자연사박물관$"},
+     "at": {
+      "near": "^자연사박물관$"
+     },
      "n": "자연사박물관",
      "t": "2004년 문을 열었다. 암석과 광물, 화석부터 곤충과 새까지 표본 4,513점이 모여 있다. 곤충관 앞에서 시간 가는 줄 모르는 사람이 많다.",
-     "en": {"n": "Natural History Museum", "t": "Opened in 2004, with 4,513 specimens from rocks, minerals and fossils to insects and birds. People lose track of time in front of the insect hall."}
+     "en": {
+      "n": "Natural History Museum",
+      "t": "Opened in 2004, with 4,513 specimens from rocks, minerals and fossils to insects and birds. People lose track of time in front of the insect hall."
+     }
     }
    ],
    "quiz": {
     "q": "대덕캠퍼스 공사는 어디부터 시작했을까요?",
-    "o": ["후문", "정문", "중앙도서관"],
+    "o": [
+     "후문",
+     "정문",
+     "중앙도서관"
+    ],
     "a": 0,
-    "en": {"q": "Where did construction of the Daedeok campus begin?", "o": ["The back gate", "The main gate", "The Central Library"]}
+    "en": {
+     "q": "Where did construction of the Daedeok campus begin?",
+     "o": [
+      "The back gate",
+      "The main gate",
+      "The Central Library"
+     ]
+    }
    },
-   "en": {"n": "From Bomunsan to Daedeok", "intro": "Founded in 1952 in Daesa-dong, Daejeon, the school built its first classrooms at the foot of Bomunsan in 1953 and began moving to Daedeok in 1978. Visit the buildings that remember the move."}
+   "en": {
+    "n": "From Bomunsan to Daedeok",
+    "intro": "Founded in 1952 in Daesa-dong, Daejeon, the school built its first classrooms at the foot of Bomunsan in 1953 and began moving to Daedeok in 1978. Visit the buildings that remember the move."
+   }
   },
   {
    "id": "hanbit",
@@ -95,37 +172,76 @@
    "xp": 60,
    "steps": [
     {
-     "at": {"c": [-175, 387]},
+     "at": {
+      "c": [
+       -175,
+       387
+      ]
+     },
      "n": "한빛의 길",
      "t": "정문에서 중앙도서관으로 이어지는 길이 한빛의 길이다. 가을이면 학교 나무 은행나무가 노랗게 물들어 걸음마다 사진을 찍게 된다.",
-     "en": {"n": "Hanbit Road", "t": "The road from the main gate to the Central Library is Hanbit Road. In autumn the ginkgo, the school tree, turns gold and you stop for a photo every few steps."}
+     "en": {
+      "n": "Hanbit Road",
+      "t": "The road from the main gate to the Central Library is Hanbit Road. In autumn the ginkgo, the school tree, turns gold and you stop for a photo every few steps."
+     }
     },
     {
-     "at": {"area": "^반도지$", "spot": "pond"},
+     "at": {
+      "area": "^반도지$",
+      "spot": "pond"
+     },
      "n": "반도지",
      "t": "물가 산책길은 짧아도 기분 전환에 딱 좋다. 교양동 수업이 끝나고 다음 수업까지 애매하게 남은 시간을 보내기 좋은 곳.",
-     "en": {"n": "Bandoji Pond", "t": "The waterside path is short but perfect for a reset, and a good place to spend that awkward gap between a general education class and the next one."}
+     "en": {
+      "n": "Bandoji Pond",
+      "t": "The waterside path is short but perfect for a reset, and a good place to spend that awkward gap between a general education class and the next one."
+     }
     },
     {
-     "at": {"area": "^어은동산$", "spot": "peak"},
+     "at": {
+      "area": "^어은동산$",
+      "spot": "peak"
+     },
      "n": "어은동산",
      "t": "캠퍼스 옆 작은 숲 동산. 오르면 대덕연구단지 쪽 하늘이 탁 트인다. 연구소들 사이에 대학이 있다는 게 실감 나는 자리다.",
-     "en": {"n": "Eeun Hill", "t": "A small wooded hill beside campus. At the top the sky opens toward Daedeok Innopolis, and you really feel the university sits among research institutes."}
+     "en": {
+      "n": "Eeun Hill",
+      "t": "A small wooded hill beside campus. At the top the sky opens toward Daedeok Innopolis, and you really feel the university sits among research institutes."
+     }
     },
     {
-     "at": {"near": "^제1학생회관$"},
+     "at": {
+      "near": "^제1학생회관$"
+     },
      "n": "제1학생회관",
      "t": "하루의 첫 결정은 점심 메뉴 확인이다. 5월 개교기념일 무렵 백마축전이 열리면 이 근처가 사람으로 꽉 찬다.",
-     "en": {"n": "Student Center 1", "t": "The first decision of the day is checking the lunch menu. Around Founding Day in May, when the Baekma Festival runs, this area packs with people."}
+     "en": {
+      "n": "Student Center 1",
+      "t": "The first decision of the day is checking the lunch menu. Around Founding Day in May, when the Baekma Festival runs, this area packs with people."
+     }
     }
    ],
    "quiz": {
     "q": "충남대의 상징 나무는 무엇일까요?",
-    "o": ["은행나무", "느티나무", "소나무"],
+    "o": [
+     "은행나무",
+     "느티나무",
+     "소나무"
+    ],
     "a": 0,
-    "en": {"q": "What is CNU's symbol tree?", "o": ["Ginkgo", "Zelkova", "Pine"]}
+    "en": {
+     "q": "What is CNU's symbol tree?",
+     "o": [
+      "Ginkgo",
+      "Zelkova",
+      "Pine"
+     ]
+    }
    },
-   "en": {"n": "A Walk Down Hanbit Road", "intro": "The Daedeok campus is said to be the fourth largest of any Korean university. Just walking it is exercise, so stroll from the main gate past a pond and a wooded hill to lunch."}
+   "en": {
+    "n": "A Walk Down Hanbit Road",
+    "intro": "The Daedeok campus is said to be the fourth largest of any Korean university. Just walking it is exercise, so stroll from the main gate past a pond and a wooded hill to lunch."
+   }
   },
   {
    "id": "cnu_nature_detective",
@@ -200,20 +316,248 @@
     "n": "The Specimen Detective: Three Clues",
     "intro": "A fictional mystery inspired by the Natural History Museum's real education programs. Narrow down a simulated specimen using clues. No collecting wildlife or entering facilities is required."
    }
+  },
+  {
+   "id": "gungdong_sky",
+   "icon": "🔭",
+   "n": "궁동 언덕의 삼천 년과 별",
+   "intro": "정문 서쪽 낮은 언덕에는 청동기 마을이 있었고, 캠퍼스 북쪽 언덕에는 시민 천문대가 있다. 땅 밑과 하늘 위를 한 번에 걸어 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "c": [
+       -266,
+       790
+      ]
+     },
+     "n": "정문 서쪽 언덕",
+     "t": "정문 서편의 해발 67m 남짓한 구릉이 대전 궁동 유적이다. 1999년 학교 박물관이 파 보니 청동기 집터 열세 기와 마한, 백제 무덤이 줄줄이 나왔고 이듬해 대전시 기념물이 됐다.",
+     "en": {
+      "n": "The Hill West of the Gate",
+      "t": "The low hill, about 67 m high, west of the main gate is the Gungdong site. When the university museum dug it in 1999 it found thirteen Bronze Age houses plus Mahan and Baekje tombs, and the city named it a monument the next year."
+     }
+    },
+    {
+     "at": {
+      "near": "^충남대학교 박물관$"
+     },
+     "n": "충남대학교 박물관",
+     "t": "궁동에서 나온 간돌검 가운데 손잡이에 마디가 둘인 것은 남한에서 가장 이른 시기 것으로 본다. 내 강의실 옆 언덕이 교과서 앞쪽 몇 장을 차지하고 있었던 셈이다.",
+     "en": {
+      "n": "CNU Museum",
+      "t": "One polished stone dagger from Gungdong, with a two-step hilt, is thought to be among the earliest in South Korea. The hill beside your lecture hall turns out to fill the first few pages of the textbook."
+     }
+    },
+    {
+     "at": {
+      "area": "^대전시민천문대 주차장$"
+     },
+     "n": "대전시민천문대",
+     "t": "2001년 5월 문을 연 지자체 1호 천문과학관이다. 낮에는 태양 흑점과 홍염을, 밤에는 행성과 성단을 망원경으로 보여 준다. 시험 기간 밤에 별 보러 왔다는 핑계는 꽤 그럴듯하다.",
+     "en": {
+      "n": "Daejeon Citizen Observatory",
+      "t": "Opened in May 2001 as the first astronomy science center run by a local government. By day it shows sunspots and prominences, by night planets and star clusters. 'I came to look at stars' is a fairly convincing excuse during exam week."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "대전시민천문대가 문을 연 해는?",
+    "o": [
+     "2001년",
+     "1993년",
+     "2012년"
+    ],
+    "a": 0,
+    "en": {
+     "q": "In what year did the Daejeon Citizen Observatory open?",
+     "o": [
+      "2001",
+      "1993",
+      "2012"
+     ]
+    }
+   },
+   "en": {
+    "n": "Three Thousand Years and the Stars of Gungdong",
+    "intro": "A Bronze Age village once sat on the low hill west of the main gate, and a public observatory stands on the hill north of campus. Walk the ground below and the sky above in one go."
+   }
   }
  ],
  "finds": [
-  {"id": "horseshoe", "icon": "🧲", "n": "백마 편자", "d": "백마상 둘레에서 찾은 반짝이는 편자. 행운의 상징이라 시험 전날 주머니에 넣는다.", "h": "신입생 단체 사진을 찍는 흰 말 곁", "at": {"near": "^백마상$", "spot": "gate"}, "en": {"n": "White horse shoe", "d": "A shiny horseshoe found by the white horse. A lucky charm for your pocket the night before an exam.", "h": "Beside the white horse where freshmen pose for group photos"}},
-  {"id": "chacha", "icon": "✈️", "n": "차차의 여행 엽서", "d": "70년 세계여행을 다녔다는 차차가 보낸 엽서. 소인이 70개쯤 찍혀 있다.", "h": "마지막으로 이사 온 학교 살림 건물", "at": {"near": "^충남대학교 본부$"}, "en": {"n": "Chacha's postcard", "d": "A postcard from Chacha, back from a 70 year world trip. It has about 70 postmarks.", "h": "The admin building that moved in last of all"}},
-  {"id": "ginkgo", "icon": "🍁", "n": "은행잎", "d": "학교 나무 은행나무 잎. 가을 한빛의 길에서 제일 많이 떨어진다.", "h": "가을이면 노랗게 물드는 도서관 가는 길", "at": {"c": [-175, 387]}, "en": {"n": "Ginkgo leaf", "d": "A leaf from the school tree, falling thickest on Hanbit Road in autumn.", "h": "The road to the library that turns yellow in autumn"}},
-  {"id": "towel", "icon": "🧺", "n": "성년의 날 수건", "d": "영탑지에 뛰어들던 시절 꼭 챙겼다는 수건. 지금은 발만 닦는 용도.", "h": "성년의 날마다 뛰어들던 연못가", "at": {"area": "^영탑지$", "spot": "pond2"}, "en": {"n": "Coming of Age towel", "d": "The towel people brought back when they jumped into Yeongtapji. Now it's just for drying your feet.", "h": "The pond people jumped into on Coming of Age Day"}},
-  {"id": "pagoda", "icon": "🗼", "n": "작은 석탑 모형", "d": "정림사지 오층석탑을 본뜬 충대석탑의 손바닥 모형.", "h": "백제 돌탑을 본뜬 탑이 선 정원", "at": {"area": "^영탑지$", "spot": "pond2"}, "en": {"n": "Mini pagoda", "d": "A palm sized model of the CNU pagoda, itself a copy of the Jeongnimsa five story pagoda.", "h": "The garden with a copy of a Baekje stone pagoda"}},
-  {"id": "tofu", "icon": "🍶", "n": "막동 두부 접시", "d": "막걸리 동산의 시작을 함께한 두부 한 접시. 음료는 각자 알아서.", "h": "막걸리 별명이 붙은 조각 동산", "at": {"area": "^조각공원$", "poi": "^조각공원$"}, "en": {"n": "Makdong tofu plate", "d": "A plate of tofu, there since Makgeolli Hill began. Drinks are up to you.", "h": "The sculpture hill nicknamed after makgeolli"}},
-  {"id": "chime", "icon": "🔔", "n": "시계탑 종소리", "d": "교시탑이 시계탑이던 시절 정각마다 울리던 종소리를 담은 작은 종.", "h": "20m 넘는 탑이 뒤에 선 책의 집", "at": {"near": "^충남대학교 중앙도서관$"}, "en": {"n": "Clock tower chime", "d": "A little bell holding the hourly chime from when the Motto Tower was a clock tower.", "h": "The house of books with a 20 m tower behind it"}},
-  {"id": "beetle", "icon": "🪲", "n": "곤충 표본 카드", "d": "자연사박물관 표본 4,513점 가운데 하나를 그린 카드.", "h": "표본 4천여 점이 모인 박물관", "at": {"near": "^자연사박물관$"}, "en": {"n": "Insect specimen card", "d": "A card showing one of the Natural History Museum's 4,513 specimens.", "h": "The museum holding over four thousand specimens"}},
-  {"id": "azalea", "icon": "🌺", "n": "철쭉 꽃잎", "d": "학교 꽃 철쭉. 봄 캠퍼스를 분홍으로 물들인다.", "h": "교양동 수업 사이 잠깐 도는 물가", "at": {"area": "^반도지$", "spot": "pond"}, "en": {"n": "Royal azalea petal", "d": "The school flower, painting the spring campus pink.", "h": "The pond loop between liberal arts classes"}},
-  {"id": "paper", "icon": "📰", "n": "충대신문", "d": "1954년 10월 창간한 학교 신문. 영자 신문 Chungdae Post도 있다.", "h": "점심마다 신문을 나눠 주는 회관 앞", "at": {"near": "^제1학생회관$"}, "en": {"n": "Chungdae Sinmun", "d": "The campus paper, first published in October 1954. There's an English paper too, the Chungdae Post.", "h": "Outside the hall where papers are handed out at lunch"}},
-  {"id": "festival", "icon": "🎉", "n": "백마축전 깃발", "d": "5월 개교기념일 무렵 열리는 백마축전의 작은 깃발.", "h": "해 지면 분위기가 바뀌는 야외 무대", "at": {"near": "^노천극장$"}, "en": {"n": "Baekma Festival flag", "d": "A little flag from the Baekma Festival, held around Founding Day in May.", "h": "The outdoor stage that changes mood after sunset"}},
+  {
+   "id": "horseshoe",
+   "icon": "🧲",
+   "n": "백마 편자",
+   "d": "백마상 둘레에서 찾은 반짝이는 편자. 행운의 상징이라 시험 전날 주머니에 넣는다.",
+   "h": "신입생 단체 사진을 찍는 흰 말 곁",
+   "at": {
+    "near": "^백마상$",
+    "spot": "gate"
+   },
+   "en": {
+    "n": "White horse shoe",
+    "d": "A shiny horseshoe found by the white horse. A lucky charm for your pocket the night before an exam.",
+    "h": "Beside the white horse where freshmen pose for group photos"
+   }
+  },
+  {
+   "id": "chacha",
+   "icon": "✈️",
+   "n": "차차의 여행 엽서",
+   "d": "70년 세계여행을 다녔다는 차차가 보낸 엽서. 소인이 70개쯤 찍혀 있다.",
+   "h": "마지막으로 이사 온 학교 살림 건물",
+   "at": {
+    "near": "^충남대학교 본부$"
+   },
+   "en": {
+    "n": "Chacha's postcard",
+    "d": "A postcard from Chacha, back from a 70 year world trip. It has about 70 postmarks.",
+    "h": "The admin building that moved in last of all"
+   }
+  },
+  {
+   "id": "ginkgo",
+   "icon": "🍁",
+   "n": "은행잎",
+   "d": "학교 나무 은행나무 잎. 가을 한빛의 길에서 제일 많이 떨어진다.",
+   "h": "가을이면 노랗게 물드는 도서관 가는 길",
+   "at": {
+    "c": [
+     -175,
+     387
+    ]
+   },
+   "en": {
+    "n": "Ginkgo leaf",
+    "d": "A leaf from the school tree, falling thickest on Hanbit Road in autumn.",
+    "h": "The road to the library that turns yellow in autumn"
+   }
+  },
+  {
+   "id": "towel",
+   "icon": "🧺",
+   "n": "성년의 날 수건",
+   "d": "영탑지에 뛰어들던 시절 꼭 챙겼다는 수건. 지금은 발만 닦는 용도.",
+   "h": "성년의 날마다 뛰어들던 연못가",
+   "at": {
+    "area": "^영탑지$",
+    "spot": "pond2"
+   },
+   "en": {
+    "n": "Coming of Age towel",
+    "d": "The towel people brought back when they jumped into Yeongtapji. Now it's just for drying your feet.",
+    "h": "The pond people jumped into on Coming of Age Day"
+   }
+  },
+  {
+   "id": "pagoda",
+   "icon": "🗼",
+   "n": "작은 석탑 모형",
+   "d": "정림사지 오층석탑을 본뜬 충대석탑의 손바닥 모형.",
+   "h": "백제 돌탑을 본뜬 탑이 선 정원",
+   "at": {
+    "area": "^영탑지$",
+    "spot": "pond2"
+   },
+   "en": {
+    "n": "Mini pagoda",
+    "d": "A palm sized model of the CNU pagoda, itself a copy of the Jeongnimsa five story pagoda.",
+    "h": "The garden with a copy of a Baekje stone pagoda"
+   }
+  },
+  {
+   "id": "tofu",
+   "icon": "🍶",
+   "n": "막동 두부 접시",
+   "d": "막걸리 동산의 시작을 함께한 두부 한 접시. 음료는 각자 알아서.",
+   "h": "막걸리 별명이 붙은 조각 동산",
+   "at": {
+    "area": "^조각공원$",
+    "poi": "^조각공원$"
+   },
+   "en": {
+    "n": "Makdong tofu plate",
+    "d": "A plate of tofu, there since Makgeolli Hill began. Drinks are up to you.",
+    "h": "The sculpture hill nicknamed after makgeolli"
+   }
+  },
+  {
+   "id": "chime",
+   "icon": "🔔",
+   "n": "시계탑 종소리",
+   "d": "교시탑이 시계탑이던 시절 정각마다 울리던 종소리를 담은 작은 종.",
+   "h": "20m 넘는 탑이 뒤에 선 책의 집",
+   "at": {
+    "near": "^충남대학교 중앙도서관$"
+   },
+   "en": {
+    "n": "Clock tower chime",
+    "d": "A little bell holding the hourly chime from when the Motto Tower was a clock tower.",
+    "h": "The house of books with a 20 m tower behind it"
+   }
+  },
+  {
+   "id": "beetle",
+   "icon": "🪲",
+   "n": "곤충 표본 카드",
+   "d": "자연사박물관 표본 4,513점 가운데 하나를 그린 카드.",
+   "h": "표본 4천여 점이 모인 박물관",
+   "at": {
+    "near": "^자연사박물관$"
+   },
+   "en": {
+    "n": "Insect specimen card",
+    "d": "A card showing one of the Natural History Museum's 4,513 specimens.",
+    "h": "The museum holding over four thousand specimens"
+   }
+  },
+  {
+   "id": "azalea",
+   "icon": "🌺",
+   "n": "철쭉 꽃잎",
+   "d": "학교 꽃 철쭉. 봄 캠퍼스를 분홍으로 물들인다.",
+   "h": "교양동 수업 사이 잠깐 도는 물가",
+   "at": {
+    "area": "^반도지$",
+    "spot": "pond"
+   },
+   "en": {
+    "n": "Royal azalea petal",
+    "d": "The school flower, painting the spring campus pink.",
+    "h": "The pond loop between liberal arts classes"
+   }
+  },
+  {
+   "id": "paper",
+   "icon": "📰",
+   "n": "충대신문",
+   "d": "1954년 10월 창간한 학교 신문. 영자 신문 Chungdae Post도 있다.",
+   "h": "점심마다 신문을 나눠 주는 회관 앞",
+   "at": {
+    "near": "^제1학생회관$"
+   },
+   "en": {
+    "n": "Chungdae Sinmun",
+    "d": "The campus paper, first published in October 1954. There's an English paper too, the Chungdae Post.",
+    "h": "Outside the hall where papers are handed out at lunch"
+   }
+  },
+  {
+   "id": "festival",
+   "icon": "🎉",
+   "n": "백마축전 깃발",
+   "d": "5월 개교기념일 무렵 열리는 백마축전의 작은 깃발.",
+   "h": "해 지면 분위기가 바뀌는 야외 무대",
+   "at": {
+    "near": "^노천극장$"
+   },
+   "en": {
+    "n": "Baekma Festival flag",
+    "d": "A little flag from the Baekma Festival, held around Founding Day in May.",
+    "h": "The outdoor stage that changes mood after sunset"
+   }
+  },
   {
    "id": "cnu_nature_cluebook",
    "icon": "📓",
@@ -430,11 +774,32 @@
   }
  ],
  "clubs": [
-  {"n": "수의과대학 밴드 동아리 천둥새", "d": "40년 넘게 이어 온 밴드. 실습이 끝난 저녁에 합주실로 모인다.", "en": {"n": "Vet college band Cheondungsae", "d": "A band with over forty years behind it. Members gather in the practice room after evening labs."}},
-  {"n": "수의과대학 농구 동아리 BULLS", "d": "전국수의학도농구대회에서 처음 우승한 팀. 실습 사이사이 코트에서 손발을 맞춘다.", "en": {"n": "Vet college basketball club BULLS", "d": "The team that won its first title at the national veterinary students' basketball tournament. They practice between labs."}},
+  {
+   "n": "수의과대학 밴드 동아리 천둥새",
+   "d": "40년 넘게 이어 온 밴드. 실습이 끝난 저녁에 합주실로 모인다.",
+   "en": {
+    "n": "Vet college band Cheondungsae",
+    "d": "A band with over forty years behind it. Members gather in the practice room after evening labs."
+   }
+  },
+  {
+   "n": "수의과대학 농구 동아리 BULLS",
+   "d": "전국수의학도농구대회에서 처음 우승한 팀. 실습 사이사이 코트에서 손발을 맞춘다.",
+   "en": {
+    "n": "Vet college basketball club BULLS",
+    "d": "The team that won its first title at the national veterinary students' basketball tournament. They practice between labs."
+   }
+  },
   null,
   null,
-  {"n": "천체관측 동아리 별누리", "d": "천문우주과학과 학생들이 꾸린다. 관측 행사 날엔 망원경 앞에 줄이 길다.", "en": {"n": "Stargazing club Byeolnuri", "d": "Run by astronomy and space science students. On public viewing nights the line at the telescope gets long."}},
+  {
+   "n": "천체관측 동아리 별누리",
+   "d": "천문우주과학과 학생들이 꾸린다. 관측 행사 날엔 망원경 앞에 줄이 길다.",
+   "en": {
+    "n": "Stargazing club Byeolnuri",
+    "d": "Run by astronomy and space science students. On public viewing nights the line at the telescope gets long."
+   }
+  },
   null
  ]
 }

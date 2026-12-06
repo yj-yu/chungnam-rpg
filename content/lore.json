@@ -165,6 +165,21 @@
    "rx": "한누리회관",
    "t": "한누리회관은 서류 일 보러 오는 곳이에요. 창구 앞에서 번호표 들고 기다려요.",
    "en": "Hannuri Hall is where you come to sort out paperwork. Number ticket in hand, you wait your turn."
+  },
+  {
+   "rx": "^충남대학교 박물관$",
+   "t": "가상의 도슨트 연습 중이에요. 유물의 발견 장소부터 이야기하면 질문이 더 많이 나오더라고요.",
+   "en": "I'm practicing a fictional docent tour. Starting with where an artifact was found gets more questions."
+  },
+  {
+   "rx": "^충남대학교 예술대학 디자인관$",
+   "t": "모의 전시 안내판을 만들고 있어요. 글자보다 여백이 먼저라는 말을 오늘 이해했어요.",
+   "en": "I'm making a mock exhibit sign. Today I finally understood why whitespace comes first."
+  },
+  {
+   "rx": "^충남대학교 제3학생회관$",
+   "t": "모의 박물관 해설을 들었는데 토기 조각 하나에도 이야기가 정말 많네요.",
+   "en": "I heard a practice museum tour. Even one piece of pottery has so many stories."
   }
  ],
  "seasons": [

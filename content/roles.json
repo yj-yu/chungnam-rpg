@@ -279,6 +279,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "museumdocent",
+   "icon": "🏺",
+   "n": "박물관 도슨트 준비팀",
+   "d": "게임 창작 이야기. 지역 문화유산을 소개할 어린이용 모의 전시를 준비한다.",
+   "color": "#94632f",
+   "xp": 180,
+   "en": {
+    "n": "Museum Docent Team",
+    "d": "Fictional game story. Prepare a mock local heritage exhibit for children."
+   },
+   "steps": [
+    {
+     "b": "충남대학교 중앙도서관",
+     "t": "중앙도서관에서 지역사 자료 정리(E)",
+     "say": "팀원이 말한다. \"유물 이름보다 먼저, 어디서 발견됐는지 설명해 보자.\"",
+     "en": {
+      "t": "Research local history at the Central Library (E)",
+      "say": "A teammate says, 'Before naming an artifact, explain where it was found.'"
+     }
+    },
+    {
+     "b": "충남대학교 박물관",
+     "t": "N8 박물관에서 모의 해설 대본 받기(E)",
+     "say": "가상의 학예팀이 정림사지 발굴 이야기를 들려준다. 모형만 사용하고 실제 유물은 만지지 않기로 한다.",
+     "en": {
+      "t": "Collect a practice script at the N8 Museum (E)",
+      "say": "The fictional curatorial team tells you about excavations at Jeongnimsa. You agree to use replicas and leave real artifacts untouched."
+     }
+    },
+    {
+     "b": "충남대학교 예술대학 디자인관",
+     "t": "디자인관에서 쉬운 그림 안내판 만들기(E)",
+     "say": "팀원이 초안을 가리킨다. \"글자 크기를 두 배로 하자. 멀리서도 읽혀야지.\"",
+     "en": {
+      "t": "Design an accessible illustrated sign at the Design Hall (E)",
+      "say": "A teammate points at the draft. 'Double the font size so it can be read from farther away.'"
+     }
+    },
+    {
+     "b": "충남대학교 제3학생회관",
+     "t": "제3학생회관에서 모의 관람객 의견 듣기(E)",
+     "say": "학생이 묻는다. \"토기 조각만 남았는데 어떻게 원래 그릇 모양을 알죠?\" 좋은 질문을 대본에 추가한다.",
+     "en": {
+      "t": "Gather mock visitor feedback at Student Hall 3 (E)",
+      "say": "A student asks, 'How do you know the original shape from a pottery fragment?' You add the question to the script."
+     }
+    },
+    {
+     "b": "충남대학교 박물관",
+     "t": "박물관에서 모의 도슨트 해설 마치기(E)",
+     "say": "가상의 관람객이 그림 안내판을 보고 고개를 끄덕인다. 팀은 질문 세 개를 다음 전시에 남긴다.",
+     "en": {
+      "t": "Finish the practice tour at the Museum (E)",
+      "say": "A fictional visitor nods at the illustrated sign. The team saves three questions for the next exhibit."
+     }
+    }
+   ]
   }
  ]
 }

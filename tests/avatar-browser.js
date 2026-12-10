@@ -279,8 +279,33 @@ module.exports=async({browser,base,out})=>{
    await page.evaluate(()=>{__g.closeCard?.();for(const d of document.querySelectorAll("dialog[open]"))d.close();document.activeElement?.blur();__g.player.cam.dist=5;});
    await page.waitForTimeout(700);
    await page.evaluate(()=>{__g.closeCard?.();document.activeElement?.blur();});
+   // CNU starts beside an automatically speaking story NPC. The lazily loaded
+   // tales module can open its card after the ordinary onboarding dismissals.
+   // Finish that real UI interaction before sampling locomotion, not while
+   // a movement input is held. Keep the NPC and its save state intact.
+   if(await page.evaluate(()=>window.SCHOOL?.id==="chungnam")){
+    await page.waitForFunction(()=>window.__g?.tales?.data,null,{timeout:150000});
+    let ready=false;
+    for(let i=0;i<4;i++){
+     const state=await (await page.waitForFunction(()=>{
+      const K=window.__g,card=document.getElementById("card"),P=K.player.pos;
+      if(!card.hidden)return {dismiss:true,title:card.querySelector("h2")?.textContent};
+      const pending=K.tales.places().folks.some(f=>!K.tales.state.met[f.id]&&Math.hypot(P.x-f.c[0],P.z-f.c[1])<3);
+      return pending?false:{dismiss:false};
+     },null,{timeout:90000})).jsonValue();
+     if(!state.dismiss){ready=true;break;}
+     console.log(name,"onboarding card",state.title);
+     const close=page.locator("#card :is(#hx-cardx,.pn-winx,#c-close,button[aria-label*='닫기'],button[aria-label*='Close']):visible").first();
+     if(mobile)await close.tap({timeout:30000});else await close.click({timeout:30000});
+     await page.waitForFunction(()=>document.getElementById("card").hidden,null,{timeout:30000});
+    }
+    assert(ready,"CNU onboarding did not clear before movement");
+   }
    if(mobile){
+    await page.locator("#stick").waitFor({state:"visible",timeout:30000});
     const b=await page.locator("#stick").boundingBox();assert(b,"mobile joystick");
+    const hit=await page.evaluate(({x,y})=>document.elementFromPoint(x,y)?.closest("#stick")?.id||null,{x:Math.round(b.x+b.width/2),y:Math.round(b.y+b.height*.17)});
+    assert.equal(hit,"stick","mobile joystick must receive the real touch");
     const cdp=await page.context().newCDPSession(page);
     await cdp.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[{x:Math.round(b.x+b.width/2),y:Math.round(b.y+b.height*.17),id:1}]});
     try{await page.waitForFunction(()=>["Walk","Run"].includes(__g.avatar.clip),null,{timeout:30000});await captureAvatarSample(page,out+"/avatar-"+name+"-move.png");}
@@ -450,6 +475,10 @@ module.exports=async({browser,base,out})=>{
     assert.equal(recovered.feet,saved.feet);
     assert.equal(recovered.colors.top,saved.colors.top);
    }
-  }catch(e){await page.screenshot({path:out+"/avatar-"+name+"-failure.png"}).catch(()=>{});throw e;}finally{await page.close();}
+  }catch(e){
+   const state=await page.evaluate(()=>{const K=window.__g,card=document.getElementById("card"),stick=document.getElementById("stick");return {avatar:K?.avatar?.status,clip:K?.avatar?.clip,speed:K?.player?.speed,pos:K?.player?.pos?.toArray(),cardHidden:card?.hidden,cardTitle:card?.hidden?null:card?.querySelector("h2")?.textContent,stickVisibility:stick?getComputedStyle(stick).visibility:null,dialogs:[...document.querySelectorAll("dialog[open]")].map(d=>d.id)};}).catch(()=>null);
+   console.error(name,"avatar failure state",JSON.stringify(state));
+   await page.screenshot({path:out+"/avatar-"+name+"-failure.png"}).catch(()=>{});throw e;
+  }finally{await page.close();}
  }
 };
